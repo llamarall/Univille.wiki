@@ -12,4 +12,4 @@
 -[Cadastrar Turma](cadastrar-turma)
 
 ### Acadêmico
--[Enturmar Aluno](enturmar-aluno
+-[Enturmar Aluno](enturmar-aluno)
