@@ -1,6 +1,6 @@
-### Sistema Acadêmico
+## Sistema Acadêmico
 
-## Cadastros
+### Cadastros
 -[Cadastrar Disciplina](cadastrar-disciplina)
 
 -[Cadastrar Professor](cadastrar-professor)
@@ -11,5 +11,5 @@
 
 -[Cadastrar Turma](cadastrar-turma)
 
-## Acadêmico
+### Acadêmico
 -[Enturmar Aluno] 
