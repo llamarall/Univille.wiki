@@ -31,8 +31,8 @@ Alternativa ao passo 7.
 1. Nome
 2. Ano
 3. Sala
-4. Turma (Cadastrar-turma)
-5. Curso (Cadastrar-curso)
+4. Turma(Cadastrar-turma)
+5. Curso(Cadastrar-curso)
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
