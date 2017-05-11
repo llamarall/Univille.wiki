@@ -1,16 +1,14 @@
-** ### NOME
-
-
  ### DESCRIÇÃO 
-{Descrição do caso de uso}
+Efetuar cadastro de disciplinas no sistema
 
 ### ATORES
-1. {Ator 1} 
-2. {Ator 2}
+1. Secretária 
+
 
 ### PRÉ-CONDIÇÕES
 1. Ter Executado [Cadastrar Curso]{Cadastrar-Curso}
-2. Ter Executado [Cadastrar Disciplina]{Cadastrar-Disciplina}
+2. Ter Executado [Cadastrar Professores]{Cadastrar-Professores}
+3. Ter Executado [Cadastrar Turma]{Cadastrar-Turma}
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro da Turma"
