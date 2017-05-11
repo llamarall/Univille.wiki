@@ -6,9 +6,7 @@ Efetuar cadastro de disciplinas no sistema
 
 
 ### PRÉ-CONDIÇÕES
-1. Ter Executado [Cadastrar Curso](Cadastrar-Curso)
-2. Ter Executado [Cadastrar Professores](Cadastrar-Professores)
-3. Ter Executado [Cadastrar Turma](Cadastrar-Turma)
+
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro de Disciplina"
@@ -35,4 +33,4 @@ Alternativa ao passo 7.
 5. [Curso](Cadastrar-curso)
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
+1. R1 - Valida Nome da disciplina (Tamanho, Não duplicado)
