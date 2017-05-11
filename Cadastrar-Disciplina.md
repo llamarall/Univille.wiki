@@ -6,9 +6,9 @@ Efetuar cadastro de disciplinas no sistema
 
 
 ### PRÉ-CONDIÇÕES
-1. Ter Executado [Cadastrar Curso]{Cadastrar-Curso}
-2. Ter Executado [Cadastrar Professores]{Cadastrar-Professores}
-3. Ter Executado [Cadastrar Turma]{Cadastrar-Turma}
+1. Ter Executado [Cadastrar Curso](Cadastrar-Curso)
+2. Ter Executado [Cadastrar Professores](Cadastrar-Professores)
+3. Ter Executado [Cadastrar Turma](Cadastrar-Turma)
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro da Turma"
