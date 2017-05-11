@@ -11,8 +11,8 @@ Efetuar cadastro de disciplinas no sistema
 3. Ter Executado [Cadastrar Turma](Cadastrar-Turma)
 
 ### FLUXO-PRINCIPAL
-1. Acessar o Link "Cadastro da Turma"
-2. Sistema mostra consulta de turmas
+1. Acessar o Link "Cadastro de Disciplina"
+2. Sistema mostra consulta de disciplinas
 3. Usuário clica na tecla "Cadastrar"
 4. Usuário Abre a tela de cadastro (Conforme protótipo anexo)
 5. Usuário Preenche as informações
@@ -21,23 +21,18 @@ Efetuar cadastro de disciplinas no sistema
 8. Sistema exibe mensagem "Salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-Alternativo ao passo 1-{Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-Alternativo ao passo 3-{Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+Alternativa ao passo 7.
+1. Usuário não preencheu nome da disciplina
+2. Valida RN1
+3. Mensagem "Deve ter 5 caracteres"
 
 ### ESTRUTURA DE DADOS
-**(Entidade 1)**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+**(Disciplina)**
+1. Nome
+2. Ano
+3. Sala
+4. Turma (Cadastrar-turma)
+5. Curso (Cadastrar-curso)
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
-2. {Regra 2}
-3. {Regra 3}
