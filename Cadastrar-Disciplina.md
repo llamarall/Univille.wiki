@@ -19,18 +19,15 @@ Efetuar cadastro de disciplinas no sistema
 8. Sistema exibe mensagem "Salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-Alternativa ao passo 7.
+Alternativa ao passo 5.
 1. Usuário não preencheu nome da disciplina
 2. Valida RN1
-3. Mensagem "Deve ter 5 caracteres"
+3. Mensagem "Campo Incorreto"
 
 ### ESTRUTURA DE DADOS
 **(Disciplina)**
 1. Nome
-2. Ano
-3. Sala
-4. [Turma](Cadastrar-turma)
-5. [Curso](Cadastrar-curso)
+2. Professor
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome da disciplina (Tamanho, Não duplicado)
+1. R1 - Valida campos do cadastro(Tamanho, não duplicado)
