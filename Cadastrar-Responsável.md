@@ -22,7 +22,7 @@ Efetuar cadastro do responsável no sistema
 Alternativa ao passo 5.
 1. Usuário não preencheu os campos obrigatórios
 2. Valida RN1
-3. Mensagem "Campo Incorreto"
+3. Mensagem "Deve preencher os campos obrigatórios"
 
 ### ESTRUTURA DE DADOS
 **(Responsável)**
