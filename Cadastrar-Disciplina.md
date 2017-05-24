@@ -6,7 +6,6 @@ Efetuar cadastro de disciplinas no sistema
 
 
 ### PRÉ-CONDIÇÕES
-1. [Cadastrar Professor](Cadastrar-professor)
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro de Disciplina"
@@ -27,7 +26,7 @@ Alternativa ao passo 5.
 ### ESTRUTURA DE DADOS
 **(Disciplina)**
 1. Nome
-2. Professor
+
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida campos obrigatórios
