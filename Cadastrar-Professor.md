@@ -33,6 +33,7 @@ Alternativo ao passo 5
 5. Sexo
 6. RG
 7. E-mail
+8. CPF
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida preenchimento dos campos obrigatórios
