@@ -4,7 +4,6 @@ Efetuar cadastro de disciplinas no sistema
 ### ATORES
 1. Secretária 
 
-
 ### PRÉ-CONDIÇÕES
 
 ### FLUXO-PRINCIPAL
