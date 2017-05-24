@@ -20,7 +20,7 @@ Efetuar cadastro de disciplinas no sistema
 
 ### FLUXOS ALTERNATIVOS
 Alternativa ao passo 5.
-1. Usuário não preencheu nome da disciplina
+1. Usuário não preencheu campos obrigatórios
 2. Valida RN1
 3. Mensagem "Campo Incorreto"
 
@@ -30,4 +30,4 @@ Alternativa ao passo 5.
 2. Professor
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida campos do cadastro(Tamanho, não duplicado)
+1. R1 - Valida campos obrigatórios
