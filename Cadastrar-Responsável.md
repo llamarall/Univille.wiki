@@ -30,6 +30,6 @@ Alternativa ao passo 5.
 2. Aluno pelo qual é responsável
 3. Endereço
 4. Telefone
-
+5. CPF
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida preenchimento dos campos obrigatórios
