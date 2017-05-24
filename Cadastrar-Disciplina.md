@@ -22,7 +22,7 @@ Efetuar cadastro de disciplinas no sistema
 Alternativa ao passo 5.
 1. Usuário não preencheu campos obrigatórios
 2. Valida RN1
-3. Mensagem "Campo Incorreto"
+3. Mensagem "Deve preencher campos obrigatórios"
 
 ### ESTRUTURA DE DADOS
 **(Disciplina)**
