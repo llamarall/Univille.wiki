@@ -33,6 +33,7 @@ Alternativa ao passo 5.
 6. Nome do responsável
 7. Telefone de contato
 8. E-mail
+9. CPF
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida preenchimento dos campos obrigatórios
