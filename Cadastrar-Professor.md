@@ -19,23 +19,20 @@ Efetuar o Cadastro dos professores
 8. Sistema exibe mensagem "Salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-Alternativo ao passo 1-{Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-Alternativo ao passo 3-{Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+Alternativo ao passo 5
+1. Usuario não preencheu os campos obrigatórios
+2. Valida RN1
+3. Mensagem "Deve preencher os campos obrigatórios"
 
 ### ESTRUTURA DE DADOS
 **(Professores)**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+1. Nome
+2. Endereço
+3. Telefone de contato
+4. Disciplina
+5. Sexo
+6. RG
+7. E-mail
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
-2. {Regra 2}
-3. {Regra 3}
+1. R1 - Valida preenchimento dos campos obrigatórios
