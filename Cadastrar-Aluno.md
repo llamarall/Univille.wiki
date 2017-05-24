@@ -35,4 +35,4 @@ Alternativa ao passo 5.
 8. E-mail
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida campos obrigatórios
+1. R1 - Valida preenchimento dos campos obrigatórios
