@@ -6,7 +6,7 @@ Efetuar cadastro do responsável no sistema
 
 
 ### PRÉ-CONDIÇÕES
-Cadastrar Aluno (cadastrar-aluno)
+Cadastrar Aluno(cadastrar-aluno)
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro do Aluno"
 2. Sistema mostra consulta do aluno
