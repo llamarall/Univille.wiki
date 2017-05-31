@@ -10,35 +10,33 @@ Efetuar enturmação de alunos em turmas disponíveis
 2.[Cadastro de Turma](cadastro-turma)
 
 ### FLUXO-PRINCIPAL
-1. Acessar o Link "Enturmar Aluno"
-2. Sistema mostra a listagem de turmas do ano letivo atual (Conforme protótipo anexo)
-3. Usuário seleciona turma
+1.Usuário acessa a tela de enturmação
+2.Sistema exibe a listagem de turmas do ano letivo atual (consulta protótipo anexo 1)
+3.Usuário seleciona turma
 4. Sistema exibe alunos já enturmados na turma selecionada
-5. Usuário seleciona pesquisa de alunos 
-6. Sistema mostra alunos que podem ser colocados na turma
+5. Usuário seleciona pesquisa de alunos
+6. Sistema mostra os alunos aptos a fazer parte da turma
 7. Usuário seleciona aluno(s) a serem enturmados
-8. Usuário clica em enturmar
-9. Sistema atualiza listagem de alunos na turma
-10. Usuário finaliza a enturmação
-11. Sistema atualiza listagem de turmas com contadores
+8. Usuário clica em "Enturmar"
+9. Sistema valida regra RN1 - Validar número máximo de alunos por turma
+10. Sistema valida regra RN2 - Não permitir enturmação de aluno com pendência na biblioteca
+11. Sistema valida regra RN3 - Não permitir enturmação de aluno com pendência financeira
+12. Sistema atualiza listagem de alunos na turma
+13. Usuário seleciona opção "Finalizar"
+14. Sistema atualiza listagem de turmas com contadores
 
 ### FLUXOS ALTERNATIVOS
-Alternativa ao passo 5.
-1. Usuário não preencheu os campos obrigatórios
-2. Valida RN1
-3. Mensagem "Deve preencher os campos obrigatórios"
+Alternativa ao passo 9 - {Validação da RN1}
+1. Usuário seleciona mais alunos do que permitido no cadastro da turma
+2. Sistema exibe mensagem "Turma no limite da capacidade"
+3. Sistema não efetua enturmação
 
 ### ESTRUTURA DE DADOS
-**(Disciplina)**
-1. Nome
-2. Sexo
-3. Idade
-4. RG
-5. Endereço
-6. Nome do responsável
-7. Telefone de contato
-8. E-mail
-9. CPF
+**(ENTURMACAO)**
+1. [ALUNO](cadastro-aluno)
+2. [TURMA](cadastro-turma)
+3. DATA/HORA
+4. USUARIO
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida numero maximo de alunos por turma
