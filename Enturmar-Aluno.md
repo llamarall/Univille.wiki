@@ -1,4 +1,4 @@
- ### DESCRIÇÃO 
+### DESCRIÇÃO 
 Efetuar enturmação de alunos em turmas disponíveis
 
 ### ATORES
@@ -6,13 +6,13 @@ Efetuar enturmação de alunos em turmas disponíveis
 2. Coordenador
 
 ### PRÉ-CONDIÇÕES
-1.[Cadastro de Aluno](cadastro-aluno)
-2.[Cadastro de Turma](cadastro-turma)
+1. [Cadastro de Aluno](cadastro-aluno)
+2. [Cadastro de Turma](cadastro-turma)
 
 ### FLUXO-PRINCIPAL
-1.Usuário acessa a tela de enturmação
-2.Sistema exibe a listagem de turmas do ano letivo atual (consulta protótipo anexo 1)
-3.Usuário seleciona turma
+1. Usuário acessa a tela de enturmação
+2. Sistema exibe a listagem de turmas do ano letivo atual (consulta protótipo anexo 1)
+3. Usuário seleciona turma
 4. Sistema exibe alunos já enturmados na turma selecionada
 5. Usuário seleciona pesquisa de alunos
 6. Sistema mostra os alunos aptos a fazer parte da turma
