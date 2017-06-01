@@ -1,5 +1,5 @@
 ### DESCRIÇÃO 
-Digitalizar a notas das avaliações
+Digitalizar a notas dos trabalhos
 
 ### ATORES
 1. Secretaria
