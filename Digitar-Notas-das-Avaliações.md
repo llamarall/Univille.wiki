@@ -9,7 +9,7 @@ Digitalizar a notas das avaliações
 1. [Cadastro de Aluno](cadastro-aluno)
 2. [Cadastro de Turma](cadastro-turma)
 3. [Cadastro de Disciplina](cadastro-disciplina)
-4. [Cadastro de Professor](cadastro-professor)
+
 
 ### FLUXO-PRINCIPAL
 1. Usuário acessa a tela de inserção das notas.
