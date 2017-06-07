@@ -31,6 +31,16 @@ Alternativa ao passo 9 - {Validação da RN1}
 2. Sistema exibe mensagem "Turma no limite da capacidade"
 3. Sistema não efetua enturmação
 
+Alternativa ao passo 10 - {Validação da RN32}
+1. Usuário seleciona aluno com pendencia na biblioteca
+2. Sistema exibe mensagem "Aluno com pendencia na biblioteca"
+3. Sistema não efetua enturmação
+
+Alternativa ao passo 11 - {Validação da RN3}
+1. Usuário seleciona aluno com pendencia financeira 
+2. Sistema exibe mensagem "Aluno com pendencia financeira"
+3. Sistema não efetua enturmação
+
 ### ESTRUTURA DE DADOS
 **(ENTURMACAO)**
 1. [ALUNO](cadastro-aluno)
