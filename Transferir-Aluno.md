@@ -41,8 +41,8 @@ Efetuar a transferência de alunos.
 ### ESTRUTURA DE DADOS
 **Transferência**
 
-1.Turma
-2.Aluno
+1. Turma
+2. Aluno
 
 ### REGRA DE NEGOCIO
 1. RN1 - Validar número máximo de alunos por turma.
