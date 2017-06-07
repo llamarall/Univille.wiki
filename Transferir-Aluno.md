@@ -38,6 +38,19 @@ Efetuar a transferência de alunos.
 2. Sistema exibe mensagem "Turma Acima do Limite"
 3. Sistema não efetua a transferência 
 
+**Alternativa ao passo 11 - {Validação da RN2}**
+
+1. Usuário seleciona turma de ano letivo maior ou menor do qual aluno ha ser transferido está
+2. Sistema exibe mensagem "Turma selecionada não está no mesmo ano letivo "
+3. Sistema não efetua a transferência 
+
+**Alternativa ao passo 12 - {Validação da RN3}**
+
+1. Usuário seleciona aluno com pendencias financeiras 
+2. Sistema exibe mensagem "Aluno com pendencia financeira"
+3. Sistema não efetua a transferência 
+
+
 ### ESTRUTURA DE DADOS
 **Transferência**
 
