@@ -46,7 +46,7 @@ Alternativa ao passo 11 - {Validação da RN3}
 1. [ALUNO](cadastro-aluno)
 2. [TURMA](cadastro-turma)
 3. DATA/HORA
-4. USUARIO
+
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida numero maximo de alunos por turma
